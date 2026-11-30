@@ -55,6 +55,6 @@ This year's meetings:
 * Nov 23: discussion of [this paper](https://www.nature.com/articles/s41467-026-71386-z) (led by kathryn)
 * Nov 30: spiking MPC
 * Dec 7: no meeting (chris away)
-* Dec 14:
+* Dec 14: roundtable
 * Dec 21: no meeting (winter break)
 * Dec 28: no meeting (winter break)
