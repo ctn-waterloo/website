@@ -7,5 +7,8 @@ Meetings take place in EC4 2101a (Boardroom), Monday at 12:30p.
 
 This year's meetings:
 
-* Jan 4:
-* Jan 11: 
+* Jan 4: roundtable
+* Jan 11: samarth on risk aware planning in spiking networks
+* Jan 18:
+* Jan 25:
+* 
