@@ -1,0 +1,9 @@
+@article{damberger2026wsLQR,
+    author = {Graeme Damberger and Omar Alejandro Garcia Alcantara and Eduardo S. Espinoza and Luis Rodolfo Garcia Carrillo and Chris Eliasmith},
+    title = {Online LQR via Weight-Space Riccati Flow in Spiking Neurons},
+    journal = {IEEE Control Systems Letters},
+    year = {2026},
+    note = {Early Access},
+    doi = {10.1109/LCSYS.2026.3760889},
+    abstract = {We present a spiking neural solver for the infinite-horizon linear quadratic regulator (LQR) that solves for the Riccati solution in synaptic weights rather than in neural activity. Prior implementations encode the flattened Riccati matrix as a neural ensemble state, so that the representational cost scales at $O(n^2)$ for a plant of order $n$. In this work, we represent only an $n$-dimensional excitation signal and solve for the Riccati matrix in the decoding weights, reducing the representational cost to $O(n)$. The resulting update law approximates the Riccati flow and is realized by three populations of spiking neurons that compute the residual of the algebraic Riccati equation. We prove convergence of the averaged flow to the stabilizing solution with an $O(1/N)$ bound on error for $N$ neurons per dimension, and establish a sufficient condition under which the closed loop is uniformly ultimately bounded. We validate the proposed architecture on a simulated six-state 3-DOF hover platform, with per-axis root-mean-square tracking error matching the ideal LQR within five percent for only 200 neurons per dimension.}
+}
