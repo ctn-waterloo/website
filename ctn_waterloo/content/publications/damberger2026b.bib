@@ -1,0 +1,9 @@
+@techreport{damberger2026b,
+  title={Fully Spiking Model Predictive Control: Solving Constrained QPs with Primal-Dual Neural Dynamics},
+  author={Graeme Damberger and Chris Eliasmith},
+  year={2026},
+  institution={arXiv},
+  number={2612.06517},
+  url={https://arxiv.org/abs/2612.06517},
+  abstract={Model predictive control (MPC) solves a constrained optimization online at every step, a computational cost that limits its implementation on embedded and low-power platforms. Neuromorphic computing is a natural fit for this iterative and dynamic computation; however, existing neuromorphic MPC still offloads the optimization to a conventional processor. We present a fully spiking MPC in which the constrained quadratic program is solved entirely by the network's own dynamics. The control trajectory is parameterized in the shifted Legendre basis, compressing the optimization to a reduced set of coefficients. The resulting problem is solved through primal-dual flow realized fully in spiking neurons through the Neural Engineering Framework. We prove the ideal flow converges to the constrained optimum, and derive an ultimate bound relating the steady-state error to the neuron count. On both a mass-spring-damper and 3-DOF hover system, we demonstrate closed-loop tracking, convergence of the control trajectory to the optimum, and that steady-state error falls at the inverse of neuron count.}
+}
